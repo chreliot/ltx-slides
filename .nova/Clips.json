@@ -1,0 +1,84 @@
+{
+  "clips" : [
+    {
+      "content" : "\\begin{frame}\n\\frametitle{${0:frametitle}}\n\n${1:content}\n\\end{frame}",
+      "name" : "Add frame",
+      "scope" : "editor",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\begin{frame}\n\t\\frametitle{$0}\n\\begin{columns}\n\\begin{column}{0.4\\textwidth}\n\\includegraphics[alt = {$1}, ${2:height} = \\text${2:height}]{${3:image-filename}} \n\\end{column}\n\\begin{column}{0.1\\textwidth}\n\\end{column}\n\\begin{column}{0.5\\textwidth}\n${4:text-on-right}\n\n\\end{column}\n\\end{columns}\n\\end{frame}\n",
+      "name" : "Add frame with image left",
+      "scope" : "editor",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\begin{frame}\n\t\\frametitle{$0}\n\\begin{columns}\n\\begin{column}{0.4\\textwidth}\n${5:text} \n\\end{column}\n\\begin{column}{0.1\\textwidth}\n\\end{column}\n\\begin{column}{0.5\\textwidth}\n\\includegraphics[alt = {${2:alt text}}, ${3:height} = \\text${3:height}]{${4:image-file-name}}\n\n\\end{column}\n\\end{columns}\n\\end{frame}\n",
+      "name" : "Add frame with image right",
+      "scope" : "editor",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\includegraphics[alt = {${0:alt-text}},${1:height}=\\text${1:height}]{${2:image-name}.jpg}\t",
+      "name" : "Include graphics",
+      "scope" : "editor",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\begin{quote}\n$0\n\\end{quote}\n$1",
+      "name" : "quote"
+    },
+    {
+      "content" : "\\textcquote[${1:page}]{${2:citation}}{$PASTEBOARD_TEXT}$3",
+      "name" : "textcquote",
+      "scope" : "editor",
+      "syntax" : "latex",
+      "trigger" : "tcq"
+    },
+    {
+      "content" : "\\blockcquote[${1:page}]{${2:citation}}{$PASTEBOARD_TEXT}$3",
+      "name" : "blockcquote",
+      "scope" : "editor",
+      "syntax" : "latex",
+      "trigger" : "bcq"
+    },
+    {
+      "content" : "\\textquote[${2:citation}][]{$PASTEBOARD_TEXT}$3",
+      "name" : "textquote",
+      "scope" : "editor",
+      "syntax" : "latex",
+      "trigger" : "txq"
+    },
+    {
+      "content" : "\\emph{$SELECTED_TEXT}",
+      "name" : "Italics (emph)",
+      "scope" : "editor",
+      "shortcut" : "cmd-alt-ctrl-i",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\textbf{$SELECTED_TEXT}",
+      "name" : "Bold",
+      "scope" : "editor",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\alert{$SELECTED_TEXT}",
+      "name" : "Alert",
+      "scope" : "editor",
+      "syntax" : "latex"
+    },
+    {
+      "content" : "\\begin{block}{${0:Title}}\n$0\n\\end{block}",
+      "name" : "New block"
+    },
+    {
+      "content" : "\\begin{exampleblock}{${0:Title}}\n$0\n\\end{exampleblock}",
+      "name" : "Example block"
+    },
+    {
+      "content" : "\\begin{alertblock}{${0:Title}}\n$0\n\\end{alertblock}",
+      "name" : "Alert block"
+    }
+  ]
+}
